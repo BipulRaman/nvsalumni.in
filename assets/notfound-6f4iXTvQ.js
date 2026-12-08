@@ -1,1 +1,0 @@
-import{t as e}from"./NotFound-U3qOZ_QP.js";var t=e;export{t as component};
