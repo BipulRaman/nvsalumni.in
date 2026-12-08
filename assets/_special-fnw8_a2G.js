@@ -1,0 +1,1 @@
+import{At as e}from"./mui-core-apqocS_o.js";import{i as t}from"./router-Buno1VKu.js";var n=e(),r=()=>(0,n.jsx)(`div`,{style:{paddingTop:`15px`,width:`100%`},children:(0,n.jsx)(t,{})});export{r as component};
