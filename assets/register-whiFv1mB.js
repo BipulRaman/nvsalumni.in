@@ -1,1 +1,0 @@
-import{At as e}from"./mui-core-apqocS_o.js";import{h as t}from"./index-BykuunuD.js";import{AttendeeSearch as n}from"./AttendeeSearch-CixPSOnb.js";import{t as r}from"./PageTabs-DVAWqEkS.js";var i=e();function a(){return(0,i.jsx)(r,{tabs:t,children:(0,i.jsx)(n,{initialMode:`register`})})}export{a as component};
