@@ -1,0 +1,1 @@
+var e=e=>[e.firstJnvName,...e.otherJnvNames??[]].filter(Boolean).join(`, `);export{e as t};

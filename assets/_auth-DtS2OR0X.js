@@ -1,0 +1,1 @@
+import{kt as e}from"./mui-core-JxRF3DPc.js";import{i as t}from"./router-BBGQCF_o.js";var n=e(),r=()=>(0,n.jsx)(t,{});export{r as component};

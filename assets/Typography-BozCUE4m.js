@@ -1,0 +1,1 @@
+import{ft as e,kt as t}from"./mui-core-JxRF3DPc.js";var n=t(),r=t=>(0,n.jsx)(e,{component:`h1`,variant:`h4`,sx:{mb:2},...t}),i=t=>(0,n.jsx)(e,{component:`h2`,variant:`h6`,sx:{mb:1.5},...t});export{i as n,r as t};
