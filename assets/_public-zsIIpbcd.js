@@ -1,1 +1,0 @@
-import{kt as e}from"./mui-core-JxRF3DPc.js";import{i as t,t as n}from"./router-BBGQCF_o.js";import{F as r,l as i,x as a}from"./index-B6EwSLZ5.js";var o=e();function s(){let{pathname:e}=n(),s=i()&&a(e,r.Events);return(0,o.jsx)(`div`,{style:{paddingTop:s?0:16,width:`100%`},children:(0,o.jsx)(t,{})})}export{s as component};
