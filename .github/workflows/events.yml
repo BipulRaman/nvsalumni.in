@@ -51,7 +51,7 @@ env:
   # Branch GitHub Pages serves this site from.
   SITE_BRANCH: web
   # Public events API. Anonymous access is enough.
-  API_BASE: https://alumniapp.azurewebsites.net
+  API_BASE: https://alumni-api-hub7fae0gufebmbd.southindia-01.azurewebsites.net
   # Public origin, used for canonical and og:url.
   SITE_ORIGIN: https://nvsalumni.in
   # Template the app build publishes. If this file is missing the job stops
