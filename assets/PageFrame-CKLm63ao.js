@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-hePW80VL.js";import{Et as t,Ot as n,et as r}from"./mui-core-B6wTATIx.js";var i=e(n(),1),a=t(),o=i.createContext(!1),s=({maxWidth:e=720,children:t})=>{let n=i.useContext(o);return(0,a.jsx)(o.Provider,{value:!0,children:(0,a.jsx)(r,{sx:{maxWidth:e,mx:`auto`,px:n?0:{xs:1,sm:2}},children:t})})};export{s as t};
