@@ -1,0 +1,1 @@
+import{Et as e}from"./mui-core-DmwB38KL.js";var t=e(),n=()=>t.jsxs(`div`,{style:{padding:`40px`,textAlign:`center`},children:[t.jsx(`h2`,{children:`Page Not Found`}),t.jsx(`p`,{children:`The page you are looking for does not exist.`})]});export{n as component};

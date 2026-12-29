@@ -1,1 +1,0 @@
-import{Et as e}from"./mui-core-B6wTATIx.js";import{I as t}from"./index-BE-_BZOn.js";import{t as n}from"./PageTabs-C-1CCpk9.js";import{t as r}from"./ProfileUpdate-CvU8uJV7.js";var i=e();function a(){return(0,i.jsxs)(i.Fragment,{children:[(0,i.jsx)(n,{tabs:t}),(0,i.jsx)(r,{})]})}export{a as component};

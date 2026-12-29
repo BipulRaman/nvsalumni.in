@@ -1,0 +1,1 @@
+import"./rolldown-runtime-BLXQ4ufn.js";import{Et as e,Ot as t}from"./mui-core-DmwB38KL.js";import{t as n}from"./PageFrame-xim6W_hF.js";import{t as r}from"./TabHeader-DQkHKfGi.js";t();var i=e(),a=({icon:e,title:t,subtitle:a,action:o,maxWidth:s,children:c})=>i.jsxs(n,{maxWidth:s,children:[(t||a||e||o)&&i.jsx(r,{icon:e,title:t,subtitle:a,action:o}),c]});export{a as t};

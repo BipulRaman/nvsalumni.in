@@ -1,0 +1,1 @@
+import{Et as e,ut as t}from"./mui-core-DmwB38KL.js";var n=e(),r=e=>n.jsx(t,{component:`h1`,variant:`h4`,sx:{mb:2},...e}),i=e=>n.jsx(t,{component:`h2`,variant:`h6`,sx:{mb:1.5},...e});export{i as n,r as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./ProfileUpdate-CuMER-jy.js";import{t}from"./PageTabs-BlWaoDA9.js";import{Dt as n}from"./index-D6buG_jM.js";import{Et as r}from"./mui-core-DmwB38KL.js";var i=r();function a(){return i.jsxs(i.Fragment,{children:[i.jsx(t,{tabs:n}),i.jsx(e,{})]})}export{a as component};

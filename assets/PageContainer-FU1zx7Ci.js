@@ -1,1 +1,0 @@
-import"./rolldown-runtime-hePW80VL.js";import{Et as e,Ot as t}from"./mui-core-B6wTATIx.js";import{t as n}from"./PageFrame-CKLm63ao.js";import{t as r}from"./TabHeader-BjHG_X2H.js";t();var i=e(),a=({icon:e,title:t,subtitle:a,action:o,maxWidth:s,children:c})=>(0,i.jsxs)(n,{maxWidth:s,children:[(t||a||e||o)&&(0,i.jsx)(r,{icon:e,title:t,subtitle:a,action:o}),c]});export{a as t};

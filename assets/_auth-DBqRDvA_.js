@@ -1,1 +1,0 @@
-import{Et as e}from"./mui-core-B6wTATIx.js";import{i as t}from"./router-BQE2l40x.js";var n=e(),r=()=>(0,n.jsx)(t,{});export{r as component};

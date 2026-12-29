@@ -1,0 +1,1 @@
+import"./rolldown-runtime-BLXQ4ufn.js";import{Et as e,Ot as t}from"./mui-core-DmwB38KL.js";import{t as n}from"./AppCard-VwqgtAFx.js";t();var r=e(),i=({children:e})=>r.jsx(n,{sx:{mb:2},children:e});export{i as t};
