@@ -1,0 +1,1 @@
+import"./rolldown-runtime-BLXQ4ufn.js";import{Et as e,Ot as t,et as n}from"./mui-core-DmwB38KL.js";import{t as r}from"./PageHeader-DF1RsSA_.js";import{t as i}from"./PageCard-BZYMJryW.js";t();var a=e(),o=()=>a.jsx(n,{sx:{mt:6},children:a.jsx(i,{children:a.jsx(r,{title:`Page not found!`,subtitle:`We couldn't find the requested page on this website.`})})});export{o as t};
