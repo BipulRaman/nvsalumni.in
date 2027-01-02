@@ -1,0 +1,1 @@
+import{t as e}from"./ProfileView-C1ctsErd.js";import{t}from"./PageTabs-B6OjOLYi.js";import{Dt as n}from"./index-DtElR4Ks.js";import{Et as r}from"./mui-core-DmwB38KL.js";var i=r();function a(){return i.jsxs(i.Fragment,{children:[i.jsx(t,{tabs:n}),i.jsx(e,{})]})}export{a as component};

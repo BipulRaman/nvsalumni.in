@@ -1,1 +1,0 @@
-import{i as e,t}from"./router-DUXCD2aL.js";import{Et as n,ft as r,u as i}from"./index-BMxhpJyJ.js";import{Et as a}from"./mui-core-DmwB38KL.js";var o=a();function s(){let{pathname:a}=t(),s=i()&&r(a,n.Events);return o.jsx(`div`,{style:{paddingTop:s?0:16,width:`100%`},children:o.jsx(e,{})})}export{s as component};
