@@ -1,0 +1,1 @@
+import{f as e}from"./router-DUXCD2aL.js";import{t}from"./ProfileView-BS1cNkMD.js";import{t as n}from"./PageTabs-CNk70TLs.js";import{Dt as r}from"./index-5O_kRDth.js";import{Et as i}from"./mui-core-DmwB38KL.js";var a=i(),o=function(){let{id:i}=e({from:`/_auth/profile/$id`});return a.jsxs(a.Fragment,{children:[a.jsx(n,{tabs:r}),a.jsx(t,{profileId:i})]})};export{o as component};
